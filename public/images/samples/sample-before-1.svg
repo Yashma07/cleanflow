@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8e3df"/>
+      <stop offset="100%" stop-color="#eef4f1"/>
+    </linearGradient>
+    <linearGradient id="mudwater" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6b6e58"/>
+      <stop offset="100%" stop-color="#4e5240"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <path d="M0,210 Q240,185 450,215 T800,200 L800,500 L0,500 Z" fill="#7c8773"/>
+  <path d="M0,260 Q280,245 520,270 T800,255 L800,500 L0,500 Z" fill="url(#mudwater)"/>
+  <!-- Sample plastic & debris clusters -->
+  <g fill="#e1e8ea" stroke="#9aa8ad" stroke-width="2">
+    <rect x="130" y="300" width="46" height="22" rx="6" transform="rotate(-14 130 300)"/>
+    <rect x="240" y="330" width="38" height="18" rx="5" transform="rotate(18 240 330)"/>
+    <rect x="460" y="310" width="52" height="24" rx="6" transform="rotate(9 460 310)"/>
+    <rect x="590" y="350" width="40" height="18" rx="5" transform="rotate(-22 590 350)"/>
+  </g>
+  <g fill="#f59e0b" opacity="0.85">
+    <circle cx="195" cy="345" r="14"/>
+    <circle cx="370" cy="360" r="18"/>
+    <circle cx="540" cy="335" r="12"/>
+  </g>
+  <path d="M90,275 C135,295 165,260 220,285" stroke="#535c4d" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M405,290 C460,310 510,280 570,295" stroke="#474f41" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <rect x="24" y="24" width="248" height="38" rx="19" fill="#133a28" opacity="0.88"/>
+  <text x="148" y="49" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#d4f59f" text-anchor="middle">SAMPLE BEFORE PHOTO</text>
+</svg>

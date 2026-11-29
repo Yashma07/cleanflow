@@ -1,0 +1,50 @@
+@import "leaflet/dist/leaflet.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#f9fbf9] text-forest-950 antialiased selection:bg-limeflow-200 selection:text-forest-950;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-forest-800 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-forest-700 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-limeflow-400 focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-lime {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-limeflow-400 px-5 py-2.5 text-sm font-bold text-forest-950 shadow-sm transition-all duration-200 hover:bg-limeflow-300 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-forest-700 focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-forest-200 bg-white px-5 py-2.5 text-sm font-semibold text-forest-900 transition-all duration-200 hover:border-forest-300 hover:bg-forest-50 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .surface-card {
+    @apply rounded-2xl border border-forest-100 bg-white shadow-card transition-all duration-200;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-forest-200 bg-white px-3.5 py-2.5 text-sm text-forest-950 placeholder:text-forest-400 transition focus:border-forest-600 focus:outline-none focus:ring-2 focus:ring-limeflow-300/60;
+  }
+
+  .label-text {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wider text-forest-700;
+  }
+}
+
+.leaflet-container {
+  font-family: inherit;
+  z-index: 10;
+}
